@@ -1,0 +1,52 @@
+[
+  {
+    "codigo": "CP-10231",
+    "cliente": "Carlos Mendoza",
+    "distrito": "Miraflores",
+    "producto": "Audífonos Bluetooth",
+    "destino": "Miraflores, Lima",
+    "estado": "En almacén",
+    "fechaEstado": "10/10/2026",
+    "actualizado": "10/10/2026 - 08:30"
+  },
+  {
+    "codigo": "CP-10232",
+    "cliente": "Lucía Torres",
+    "distrito": "San Borja",
+    "producto": "Zapatillas running",
+    "destino": "San Borja, Lima",
+    "estado": "En ruta",
+    "fechaEstado": "13/10/2026",
+    "actualizado": "10/10/2026 - 10:15"
+  },
+  {
+    "codigo": "CP-10233",
+    "cliente": "Jorge Ramos",
+    "distrito": "Surco",
+    "producto": "Cafetera eléctrica",
+    "destino": "Surco, Lima",
+    "estado": "Entregado",
+    "fechaEstado": "12/10/2026",
+    "actualizado": "10/10/2026 - 12:40"
+  },
+  {
+    "codigo": "CP-10234",
+    "cliente": "Ana Quispe",
+    "distrito": "La Molina",
+    "producto": "Paquete estándar",
+    "destino": "La Molina, Lima",
+    "estado": "En almacén",
+    "fechaEstado": "10/10/2026",
+    "actualizado": "10/10/2026 - 09:00"
+  },
+  {
+    "codigo": "CP-10235",
+    "cliente": "Pedro Salas",
+    "distrito": "Barranco",
+    "producto": "Paquete estándar",
+    "destino": "Barranco, Lima",
+    "estado": "En ruta",
+    "fechaEstado": "13/10/2026",
+    "actualizado": "13/10/2026 - 11:20"
+  }
+]
